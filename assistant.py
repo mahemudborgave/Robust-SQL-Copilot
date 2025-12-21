@@ -457,7 +457,8 @@ from core.text2sql.query_generator_2 import Text2SQL
 from core.tools.JupyterTool import NotebookManager
 from pydantic import BaseModel, Field
 
-SQl_Engine = Text2SQL("gpt-4o-mini","",db_type='mysql',host='host',port=3306,username='name',password='password',database='db_name',add_additional_context=True,max_attempts=10)
+# SQl_Engine = Text2SQL("gpt-4o-mini","",db_type='mysql',host='host',port=3306,username='name',password='password',database='db_name',add_additional_context=True,max_attempts=10)
+SQl_Engine = Text2SQL("gpt-4o-mini","",db_type='mysql',host='mysql',port=3306,username='rockwell',password='12345',database='rockwelldb',add_additional_context=True,max_attempts=10)
 
 class GetRelavantTables(BaseModel):
     """
